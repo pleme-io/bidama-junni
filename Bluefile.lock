@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "bluefile_b3": "b3:786f0e4b8125c57711fbd8fb9c26bb542fb7d977acf0adc29b86cd891149e601",
+  "manifest": {
+    "schema": 1,
+    "name": "bidama-junni",
+    "version": "0.1.0",
+    "needs": {},
+    "when": "anytime",
+    "sources": {},
+    "packages": [
+      "bidamas"
+    ],
+    "runs": {},
+    "tools": [],
+    "checks": {},
+    "apps": {},
+    "catalog": "bidamas/CATALOG.md",
+    "coverage": "gen/test-beside.b"
+  },
+  "sources": {}
+}
